@@ -1,7 +1,7 @@
 <div align="center">
   <h1>JAMES SEDDON</h1>
 
-  <p>Full-stack creator. End-to-end design, engineering and systems for founders who need more.</p>
+  <p>Full-Stack Creator.</p>
 
   <p>
     <a href="https://jseddon.com"><strong>jseddon.com</strong></a>
@@ -93,8 +93,6 @@
 **Product** · **Design** · **Native apps** · **Web platforms** · **Infrastructure** · **Accessibility** · **AI and automation**
 
 I combine product thinking, design, engineering and systems expertise to handle the difficult joins between disciplines, and carry ideas through to working, production-ready products.
-
-Past clients include the American Red Cross, British Red Cross and University of Bristol, plus entrepreneurs and artists such as Bill Tai and Matt Sorum of Guns N' Roses.
 
 <p>
   <a href="https://jseddon.com/about/"><strong>About me</strong></a>
